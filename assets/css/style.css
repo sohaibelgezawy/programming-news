@@ -1,0 +1,56 @@
+:root{--navy:#0b1f3a;--red:#d7263d;--ink:#101828;--muted:#667085;--line:#e4e7ec;--soft:#f2f4f7}
+body{font-family:'Archivo',system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,h4,h5,.headline{font-family:'Archivo',system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.article-body{font-family:'Source Serif 4',Georgia,serif;font-size:1.2rem;line-height:1.8;max-width:68ch}
+a{color:inherit}
+/* top bar + masthead */
+.topbar{background:var(--navy);color:#cbd5e1;font-size:.82rem}
+.topbar a{color:#fff;text-decoration:none}
+.topbar a:hover{text-decoration:underline}
+.brand{font-weight:900;font-size:1.75rem;letter-spacing:-.04em;color:var(--navy);text-decoration:none}
+.brand b{background:var(--red);color:#fff;padding:0 .35rem;border-radius:4px;margin-right:.25rem}
+.main-nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:1030}
+.main-nav .nav-link{font-weight:600;color:var(--ink);padding:.9rem 1rem}
+.main-nav .nav-link:hover,.main-nav .nav-link.active{color:var(--red)}
+.main-nav .nav-link.active{box-shadow:inset 0 -3px 0 var(--red)}
+.btn-news{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+.btn-news:hover{background:#b81d31;border-color:#b81d31;color:#fff}
+.btn-ink{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700}
+.btn-ink:hover{background:#06142a;color:#fff}
+/* tags + meta */
+.cat-tag{display:inline-block;background:var(--red);color:#fff;font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:4px;text-decoration:none}
+.meta{color:var(--muted);font-size:.85rem}
+.chip{display:inline-block;padding:.35rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.88rem;font-weight:600;text-decoration:none;color:var(--ink);background:#fff}
+.chip:hover{border-color:var(--navy)}
+.chip.active{background:var(--navy);border-color:var(--navy);color:#fff}
+/* hero */
+.hero{position:relative;display:block;border-radius:10px;overflow:hidden;min-height:460px;color:#fff;text-decoration:none;background:var(--navy)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,31,58,0) 25%,rgba(11,31,58,.92) 100%)}
+.hero .hero-text{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:2rem}
+.hero h2{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+.hero:hover h2{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:6px}
+/* story cards */
+.story{display:block;text-decoration:none;height:100%}
+.story img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;background:var(--soft)}
+.story h3{font-size:1.2rem;margin:.6rem 0 .35rem}
+.story:hover h3{color:var(--red)}
+.story p{color:var(--muted);margin:0 0 .4rem;font-size:.95rem}
+.side-item{display:flex;gap:.9rem;padding:.9rem 0;border-bottom:1px solid var(--line);text-decoration:none}
+.side-item:last-child{border-bottom:0}
+.side-item img{width:84px;height:64px;object-fit:cover;border-radius:6px;flex:none}
+.side-item h4{font-size:.98rem;margin:0 0 .2rem}
+.side-item:hover h4{color:var(--red)}
+.section-title{font-size:1.35rem;padding-bottom:.6rem;margin-bottom:1.2rem;border-bottom:3px solid var(--navy);display:flex;align-items:center;gap:.6rem}
+.section-title::before{content:"";width:10px;height:22px;background:var(--red);border-radius:2px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1.5rem}
+/* footer */
+.site-footer{background:var(--navy);color:#cbd5e1;margin-top:4rem}
+.site-footer a{color:#fff;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+/* auth pages */
+.auth-page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1.5rem;background:var(--soft)}
+.auth-card{width:100%;max-width:440px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:2.2rem;box-shadow:0 10px 30px rgba(16,24,40,.08)}
+.auth-card .brand{display:block;text-align:center;margin-bottom:.25rem}
+.auth-card .form-control{padding:.7rem .9rem}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
